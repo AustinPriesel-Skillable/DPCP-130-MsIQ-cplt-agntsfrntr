@@ -157,7 +157,7 @@ In this exercise, you will sign in to Microsoft 365 Copilot Chat as Priya Nair a
    
     Now the agent is ready to use.
 
-    ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%205/media/image11.png)
+    ![](./media/imagees7.png)
 
 
 ## Exercise 2: Build the Summer Clearance Campaign Brief
@@ -168,8 +168,8 @@ David Kim has asked Priya for a complete campaign plan for the Summer Clearance 
 
 1. Open a chat with the Zava Retail Marketing Operations Advisor.
 
-    ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%205/media/image11.png)
-
+    ![](./media/imagees7.png)
+   
 2. Enter the following prompt, then select **Send**:
 
     ```
