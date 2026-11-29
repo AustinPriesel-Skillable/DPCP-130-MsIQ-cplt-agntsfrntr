@@ -57,20 +57,20 @@ Patricia logs into Copilot to review Festive Campaign readiness.
 
 4. Explore the Copilot chat environment.
 
-    !![](./media/imagees1.png)
+    ![](./media/imagees1.png)
 
 5. In the left **navigation pane**, look for **Agents**. Select **More agents**. In the **Agent Store** window, under
     the **Built by Microsoft** section, select **Researcher**.
 
-    !![](./media/imagees2.png)
-    !![](./media/imagees3.png)
+    ![](./media/imagees2.png)
+    ![](./media/imagees3.png)
 
 6. Select **open**.
-   !![](./media/imagees4.png)
+   ![](./media/imagees4.png)
 
 7. The **Researcher Agent window** opens in a new pane.
 
-    !![](./media/imagees5.png)
+   ![](./media/imagees5.png)
 
 ## Exercise 2: Run Your First Research Prompt (Campaign Intelligence)
 
