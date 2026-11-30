@@ -169,12 +169,11 @@ Patricia Gray (Regional operations manager) is seeking for an overview of the op
 
 3. Go to **Expand Navigation** icon to open the menu. Select **Frontline Operations Agent** to open and access the agent.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/image14.png)
+    ![](./media/img66.png)
 
 4. Now, Patricia can use the agent directly inside Teams. **Frontline Operations Agent** can be accessed under Microsoft Teams.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/image15.png)
-
+    ![](./media/img55.png)
 
 ## Exercise 3: Action and Decision Intelligence
 
