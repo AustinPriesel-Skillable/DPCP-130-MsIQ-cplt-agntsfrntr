@@ -91,21 +91,17 @@ Patricia logs into Copilot to review Festive Campaign readiness.
 
 4. Explore the Copilot chat environment.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/kk1.png)
+    ![](./media/img45.png)
 
-5. Expand **navigation pane**, and look for **More agents**.
+5. Expand **navigation pane**, and look for **Agents**->**New Agent**.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/kk2.png)
+    ![](./media/img46.png)
 
-6. Select **+ Create Agent** to start building a new agent.
+6. Click **Skip** to move to configure page.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/kk3.png)
+    ![](./media/img47.png)
   
-7. Click **Skip** to move to configure page.
-
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/kk4.png)
-  
-8. When the **Agent creation panel** opens, paste the following details in respective fields to build the agent.
+7. When the **Agent creation panel** opens, paste the following details in respective fields to build the agent.
 
     - **Name:** +++Frontline Operations Assistant+++
     - **Description:** +++Supports store staff, field workers, frontline teams with schedules, SOPs, customer help, daily operations.+++
@@ -115,12 +111,11 @@ Patricia logs into Copilot to review Festive Campaign readiness.
 
     ![](./media/img33.png)
 
-
-9. Navigate to the **Knowledge** section, select **+Add knowledge**, then select the **attach icon** to add knowledge sources.
+8. Navigate to the **Knowledge** section, select **+Add knowledge**, then select the **attach icon** to add knowledge sources.
 
     ![](./media/img32.png)
    
-10. Select the below files from **C:\Labfiles\Lab5-Lab files** and select **Open**.
+9. Select the below files from **C:\Labfiles\Lab5-Lab files** and select **Open**.
 
     - SOP PDFs
     - Employee handbook
@@ -132,14 +127,14 @@ Patricia logs into Copilot to review Festive Campaign readiness.
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/q7.png)
 
 
-11. Verify that all the selected files are uploaded in the Knowledge sources.
+10. Verify that all the selected files are uploaded in the Knowledge sources.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/kk6.png)
 
-12. Disable Cloud files, Outlook, Teams, and Web search options so that the agent uses only the given knowledge source.
+11. Disable Cloud files, Outlook, Teams, and Web search options so that the agent uses only the given knowledge source.
    ![](./media/img34.png)
 
-13. Click **Create** to publish the agent.
+12. Click **Create** to publish the agent.
 
     >[!Note] Wait for 5-10 minutes for the agent building process completion.
 
@@ -147,7 +142,7 @@ Patricia logs into Copilot to review Festive Campaign readiness.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/q10.png)
   
-14. Once the agent is created successfully, click **Start Chat** to start using the agent.
+13. Once the agent is created successfully, click **Start Chat** to start using the agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/kk8.png)
 
