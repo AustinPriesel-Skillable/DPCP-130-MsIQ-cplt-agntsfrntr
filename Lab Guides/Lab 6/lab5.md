@@ -4,8 +4,8 @@
 
 ## Lab objectives
 
-In this lab, you will create a Frontline Operations Agent using Microsoft 365 Copilot Agent Builder. The agent will help frontline workers, store managers, and supervisors handle daily operations, customer service, shift readiness, compliance, and escalation workflows. You will configure agent instructions, upload enterprise knowledge sources, test prompts, validate outputs, and optimize responses. After completing this lab, you will be able to:
-- Create a Microsoft 365 Copilot custom agent
+In this lab, you will create a Frontline Operations Agent using Microsoft Copilot Agent Builder. The agent will help frontline workers, store managers, and supervisors handle daily operations, customer service, shift readiness, compliance, and escalation workflows. You will configure agent instructions, upload enterprise knowledge sources, test prompts, validate outputs, and optimize responses. After completing this lab, you will be able to:
+- Create a Microsoft Copilot custom agent
 - Configure frontline retail agent instructions
 - Upload knowledge sources for grounding
 - Test store operations prompts
@@ -29,7 +29,7 @@ Zava Retail is a rapidly expanding multi-format retail chain operating:
 - Thousands of frontline operational requests every week
 
 
-Zava Retail has invested in Microsoft 365 and wants to modernize store execution using a Microsoft 365 Copilot Frontline Agent.
+Zava Retail has invested in Microsoft 365 and wants to modernize store execution using a Microsoft Copilot Frontline Agent.
 
 ### Key Challenges:
 - Managers spend too much time answering repetitive questions
@@ -79,33 +79,33 @@ The store manager at Zava Retail is responsible for store performance, customer 
 
 Patricia logs into Copilot to review Festive Campaign readiness.
 
-1. Navigate to +++https://m365copilot.com/+++ to open Microsoft 365 copilot page.
+1. Navigate to +++https://m365copilot.com/+++ to open the Microsoft Copilot page.
 
-1. Enter the **Username - +++@lab.CloudPortalCredential(User1).Username+++** in the field and then click on the **Next** button to proceed.
+2. Enter the **Username - +++@lab.CloudPortalCredential(User1).Username+++** in the field and then click on the **Next** button to proceed.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/image1.png)
 
-1. Enter **TAP Token - +++@lab.CloudPortalCredential(User1).AccessToken+++** in the field and then click on the **Sign in** button and click on the **Yes** to stay Signed in.
+3. Enter **TAP Token - +++@lab.CloudPortalCredential(User1).AccessToken+++** in the field and then click on the **Sign in** button and click **Yes** to stay signed in.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/image2.png)
 
-1. Explore the Copilot chat environment.
+4. Explore the Copilot chat environment.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/kk1.png)
 
-1. Expand **navigation pane**, and look for **More agents**.
+5. Expand **navigation pane**, and look for **More agents**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/kk2.png)
 
-1. Select **+ Create Agent** to start building a new agent.
+6. Select **+ Create Agent** to start building a new agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/kk3.png)
   
-1. Click **Skip** to move to configure page.
+7. Click **Skip** to move to configure page.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/kk4.png)
   
-1. When the **Agent creation panel** opens, paste the following details in respective fields to build the agent.
+8. When the **Agent creation panel** opens, paste the following details in respective fields to build the agent.
 
     - **Name:** +++Frontline Operations Assistant+++
     - **Description:** +++Supports store staff, field workers, frontline teams with schedules, SOPs, customer help, daily operations.+++
@@ -113,14 +113,14 @@ Patricia logs into Copilot to review Festive Campaign readiness.
   
     `You are a frontline operations assistant for employees. Help workers with shift guidance, store procedures, customer service responses, escalation steps, daily checklists, safety reminders, and quick answers. Keep responses concise and mobile-friendly.`
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/kk5.png)
+    ![](./media/img33.png)
 
 
-1. Navigate to **Knowledge** section to add knowledge sources. Select **Upload from device**.
+9. Navigate to the **Knowledge** section, select **+Add knowledge**, then select the **attach icon** to add knowledge sources.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/q6.png)
-
-1. Select the below files from **C:\Labfiles\Lab5-Lab files** and select **Open**.
+    ![](./media/img32.png)
+   
+10. Select the below files from **C:\Labfiles\Lab5-Lab files** and select **Open**.
 
     - SOP PDFs
     - Employee handbook
@@ -132,11 +132,14 @@ Patricia logs into Copilot to review Festive Campaign readiness.
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/q7.png)
 
 
-1. Verify that all the selected files are uploaded in the Knowledge sources.
+11. Verify that all the selected files are uploaded in the Knowledge sources.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/kk6.png)
 
-1. Click **Create** to publish the agent.
+12. Disable Cloud files, Outlook, Teams, and Web search options so that the agent uses only the given knowledge source.
+   ![](./media/img34.png)
+
+13. Click **Create** to publish the agent.
 
     >[!Note] Wait for 5-10 minutes for the agent building process completion.
 
@@ -144,7 +147,7 @@ Patricia logs into Copilot to review Festive Campaign readiness.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/q10.png)
   
-1. Once the agent is created successfully, click **Start Chat** to start using the agent.
+14. Once the agent is created successfully, click **Start Chat** to start using the agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/kk8.png)
 
@@ -165,15 +168,15 @@ Patricia Gray (Regional operations manager) is seeking for an overview of the op
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/image2.png)
 
 
-1. Open Microsoft Teams. Select **Copilot** icon from the left navigation pane.
+2. Open Microsoft Teams. Select **Copilot** icon from the left navigation pane.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/image13.png)
 
-1. Go to **Expand Navigation** icon to open the menu. Select **Frontline Operations Agent** to open and access the agent.
+3. Go to **Expand Navigation** icon to open the menu. Select **Frontline Operations Agent** to open and access the agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/image14.png)
 
-1. Now, Patricia can use the agent directly inside Teams. **Frontline Operations Agent** can be accessed under Microsoft Teams.
+4. Now, Patricia can use the agent directly inside Teams. **Frontline Operations Agent** can be accessed under Microsoft Teams.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/image15.png)
 
@@ -186,13 +189,13 @@ This exercise will help Frontline Operations Agent perform a task or take a spec
 
 1. Navigate to +++https://m365copilot.com/+++ Microsoft 365 copilot page.
 
-1. David Turner, Cashier at Zava Retail is starting the day and looking for a quick checklist. To execute this step, go to the Frontline Operations agent, paste the below given prompt in the field, and then click on the **Send** button.
+2. David Turner, Cashier at Zava Retail is starting the day and looking for a quick checklist. To execute this step, go to the Frontline Operations agent, paste the below given prompt in the field, and then click on the **Send** button.
 
     `I am opening cashier. Give me first 20-minute startup checklist.`
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/kk10.png)
 
-1. Review the output:
+3. Review the output:
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/q14.png)
 
@@ -209,9 +212,9 @@ This exercise will help Frontline Operations Agent perform a task or take a spec
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/q16.png)
   
-1. Review the output:
+2. Review the output:
 
-    - The agent will fetch the official policies and SOPs from knowledge
+    - The agent will fetch the official policies and SOPs from the knowledge
     source and provide the response.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/q17.png)
@@ -221,13 +224,13 @@ This exercise will help Frontline Operations Agent perform a task or take a spec
     >[!Note] Generated outputs are non-deterministic and may vary across users, sessions, and environments.
 
 
-1. Paste the below given prompt in the field and then click on the **Send** button.
+3. Paste the below given prompt in the field and then click on the **Send** button.
 
     `Product out of stock during sale. What are the next steps?`
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/q19.png)
 
-1. Review the output:
+4. Review the output:
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/image32.png)
 
@@ -244,19 +247,19 @@ This exercise will help Frontline Operations Agent perform a task or take a spec
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/image34.png)
 
-1. Review the output:
+2. Review the output:
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/image35.png)
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/image36.png)
 
-1. Paste the below given prompt in the field, and then click on the **Send** button.
+3. Paste the below given prompt in the field, and then click on the **Send** button.
 
     `A new hire joined today as sales associate. Give Day 1 onboarding checklist.`
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/image37.png)
 
-1. Review the output:
+4. Review the output:
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/image38.png)
 
@@ -271,7 +274,7 @@ This exercise will help Frontline Operations Agent perform a task or take a spec
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/image40.png)
 
-1. Review the output:
+2. Review the output:
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/image41.png)
 
@@ -286,11 +289,11 @@ This exercise will help Frontline Operations Agent perform a task or take a spec
 
 1. Evaluate whether the Frontline Operations Agent’s summary meets your expectations.
 
-1. If results are too broad or missing key details, refine your prompt.
+2. If results are too broad or missing key details, refine your prompt.
 
     **Example**: “Narrow this summary to focus only on critical risks and delivery blockers.”
 
-1. Export or copy the summary for documentation, reports, or meeting notes.
+3. Export or copy the summary for documentation, reports, or meeting notes.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/image45.png)
 
@@ -308,7 +311,7 @@ This exercise will help Frontline Operations Agent perform a task or take a spec
 
 ## Summary
 
-In this lab, learners explored how Zava Retail can improve store operations using a **Microsoft 365 Copilot Frontline Operations Agent**. With 250 stores, 8,000 employees, and high seasonal demand, Zava Retail needed a scalable solution to reduce manager workload, improve consistency, and support frontline staff in real time.
+In this lab, learners explored how Zava Retail can improve store operations using a **Microsoft Copilot Frontline Operations Agent**. With 250 stores, 8,000 employees, and high seasonal demand, Zava Retail needed a scalable solution to reduce manager workload, improve consistency, and support frontline staff in real time.
 
 In this lab, you created a custom agent to help store associates, cashiers, supervisors, and managers with daily tasks such as opening and closing procedures, shift readiness, promotions, returns, stock issues, safety incidents, and escalations.
 
