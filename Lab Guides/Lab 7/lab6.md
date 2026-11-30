@@ -16,9 +16,9 @@ Microsoft IQ represents a unified intelligence layer that brings contextual, wor
 
 ### Task 1: Access the Agent Creation Tool
 
-1. Navigate to +++https://m365.cloud.microsoft/+++ to open Microsoft 365 Copilot.
+1. Navigate to +++https://m365.cloud.microsoft/+++ to open Microsoft Copilot.
 
-1. Sign in with your Microsoft 365 Copilot account.
+2. Sign in with your Microsoft Copilot account.
 
     - Username - +++@lab.CloudPortalCredential(User1).Username+++
     - TAP Token - +++@lab.CloudPortalCredential(User1).AccessToken+++
@@ -28,57 +28,57 @@ Microsoft IQ represents a unified intelligence layer that brings contextual, wor
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/image101.png)
 
 
-1. Click **Yes**, to stay signed in.
+3. Click **Yes**, to stay signed in.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/image2.png)
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/pp1.png)
 
-1. From the left navigation bar, select **App Launcher** and then select **SharePoint**.
+4. From the left navigation bar, select **App Launcher** and then select **SharePoint**.
   
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/pp2.png)
+    ![](./media/bb12.png)
 
-1. On the SharePoint home page, create your organization’s site. Select **Build** from the left navigation bar.
+5. On the SharePoint home page, create your organization’s site. Select **Build** from the left navigation bar.
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a3.png)
 
-1. Select **Site** to create your organization’s site.
+6. Select **Site** to create your organization’s site.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a4.png)
 
-1. Select **Standard Team** as a Site template.
+7. Select **Standard Team** as a Site template.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a5.png)
   
-1. Select **Use template**.
+8. Select **Use template**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a6.png)
 
-1. Paste the site name as +++ZavaSite+++ and then click **Create Site** button.
+9. Paste the site name as +++ZavaSite+++ and then click **Create Site** button.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a7.png)
   
-    >[!Note] If you encounter any error in **site address** please add 3-digit unique number at the end of ZavaSite to make the address unique.
+    >[!Note] If you encounter any error in the **site address**, please add 3-digit unique number at the end of ZavaSite to make the address unique.
 
-1. Select **Go to site** to open the newly created site.
+10. Select **Go to site** to open the newly created site.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a8.png)
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a9.png)
 
-1. From the **Documents** Section, select **Documents** and then select **Folder upload**.
+11. From the **Documents** Section, select **Documents** and then select **Folder upload**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/pp3.png)
   
-1. Navigate to **C:\Labfiles\Lab6-Lab files** and select **HR Document** folder and then select **Open** to add this folder in the site.
+12. Navigate to **C:\Labfiles\Lab6-Lab files** and select **HR Document** folder and then select **Open** to add this folder in the site.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a11.png)
   
-1. Select **Upload** to upload the folder in the site.
+13. Select **Upload** to upload the folder in the site.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a12.png)
   
-1. Similarly add the remaining folders individaully in the site.
+14. Similarly, add the remaining folders individually to the site.
 
     - Product Specs Folder
     - Project Updates
@@ -94,13 +94,14 @@ Microsoft IQ represents a unified intelligence layer that brings contextual, wor
 
 With your SharePoint site open and your frontline scenario selected, you will now build the agent.
   
-1. Navigate back to M365 Copilot window.
+1. Navigate back to the Microsoft Copilot window.
   
-1. In the **left navigation**, select **New Agent.** Select **Skip** to move to agent configure page.
+2. In the **left navigation**, select **Agents**->**New Agent**. Select **Skip** to move to the agent configure page.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/pp4.png)
+   ![](./media/bb13.png)
+   ![](./media/bb14.png)
 
-1. When the **Create new agent panel** opens, paste the following information in the respective fields:
+3. When the **Create new agent panel** opens, paste the following information in the respective fields:
 
     - **Agent Name**:
 
@@ -117,29 +118,29 @@ With your SharePoint site open and your frontline scenario selected, you will no
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/pp5.png)
 
 
-1. Navigate back to SharePoint window and copy the **HR Document** folder URL.
+4. Navigate back to the SharePoint window and copy the **HR Document** folder URL.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a17.png)
   
-1. Navigate back to the M365 Copilot window and under **Knowledge tab** paste the copied URL to add the folder in the agent.
+5. Navigate back to the Microsoft Copilot window and under **Knowledge tab** paste the copied URL to add the folder in the agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a18.png)
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a19.png)
 
-1. Similarly add the remaining folders.
+6. Similarly, add the remaining folders.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a20.png)
   
-1. Click **Create** to finalize your agent configuration.  
+7. Click **Create** to finalize your agent configuration.  
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/pp7.png)
 
-1. Select **Start Chat** to open newly created agent.
+8. Select **Start Chat** to open newly created agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/pp8.png)
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/pp9.png)
+    ![](./media/bb15.png)
 
 
 ### Task 3: Test Your Agent
@@ -148,15 +149,15 @@ Testing your agent validates both grounding knowledge and the quality of its res
 
 1. Navigate back to SharePoint window. Open **Agent Chat** on the right side of the ZavaSite page.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a24.png)
+    ![](./media/bb16.png)
 
-1. In the chat field, paste the following prompt and select **Send button**.
+2. In the chat field, paste the following prompt and select **Send button**.
 
     `"Summarize the project plan”`
   
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a25.png)
+    ![](./media/bb17.png)
 
-1. Review the output:  
+3. Review the output:  
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a26.png)
 
@@ -167,38 +168,40 @@ The default Instructions field in SharePoint's agent creator is powerful but lim
 
 ### Task 1: Open Your Agent in Copilot Studio
 
-1. Navigate back to M365 Copilot window.
-1. Click on ellipsis icon(...) and select **Edit.**
+1. Navigate back to the Microsoft Copilot window.
+2. Click on ellipsis icon(...) and select **Edit.**
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/pp12.png)
 
-1. Select the ellipsis icon on the upper left corner. Select **Copy to Copilot studio**.
+3. Select the ellipsis icon in the upper-left corner. Select **Copy to Copilot studio**.
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/pp13.png)
 
-1. A confirmation prompt window will pop-up. Select **Get Started.**
+4. A confirmation prompt window will pop-up. Select **Get Started.**
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/pp10.png)
 
-1. Select your **Environment** and Click **Continue**.
+5. Select your **Environment** and click **Continue**.
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/pp11.png)
 
-1. You will be redirected to the Copilot Studio page. Here you can edit the instructions, and paste the below given instructions:
+6. You will be redirected to the Copilot Studio page. Here you can edit the instructions and paste the below given instructions:
 
     +++You are the Project Knowledge Assistant. Answer only questions related to store operations using the connected SharePoint knowledge sources. If a connected agent has already handled the user's request, do not repeat the transfer, re-evaluate the same request, or invoke the connected agent again. Do not rephrase or repeat the connected agent's response. After a connected agent completes its response, consider the request finished unless the user asks a new question. Always cite the source document when available.+++ Also remove copy from the agent's name.
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/pp14.png)
+
+   >[!Note] If this page is not open properly, try again.
   
-1. Click **Create**.
+7. Click **Create**.
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/pp15.png)
 
-1. After reviewing your agent, Click **Publish**.
+8. After reviewing your agent, Click **Publish**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a33.png)
   
-1. Click **Publish** again
+9. Click **Publish** again
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a34.png)
 
@@ -211,39 +214,39 @@ Topics in Copilot Studio are rule-based conversation flows that trigger when spe
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a35.png)
 
-1. Select + **Add a topic \> From blank.**
+2. Select + **Add a topic \> From blank.**
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a36.png)
 
-1. Paste the name of the topic:
+3. Paste the name of the topic:
 
     `Out-of-Scope Redirect`
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a37.png)
   
-1. In the Trigger section, paste the following phrases as trigger phrases (one per line):
+4. In the Trigger section, paste the following phrases as trigger phrases (one per line):
 
     `- I need help with something else - Can you help me with HR? - This is not related to my work - I have a different question`
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a38.png)
 
-1. Click **+ icon** below the trigger node to add a Message node. Select **Send a Message**.
+5. Click **+ icon** below the trigger node to add a Message node. Select **Send a Message**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/image27.png)  
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/image28.png)
 
-1. Paste the following text in the message description box:
+6. Paste the following text in the message description box:
 
     `I am specialized for HR & Payroll Assistant questions. For other topics, please contact your team lead or visit the company intranet. Is there anything else I can help you with in my area?`
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/image29.png)
 
-1. Select the + sign below the message node, then select Topic Management->End conversion.
+7. Select the + sign below the message node, then select Topic Management->End conversion.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/pp16.png)
 
-1. Click **Save** to save the topic and then, select **Publish(2 times)** to publish the agent again.
+8. Click **Save** to save the topic and then, select **Publish(2 times)** to publish the agent again.
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a39.png)
 
@@ -256,11 +259,11 @@ Topics in Copilot Studio are rule-based conversation flows that trigger when spe
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a41.png)
 
-1. Paste the following prompt, and select the **Send** button: +++Can you help me with HR?+++
+2. Paste the following prompt, and select the **Send** button: +++Can you help me with HR?+++
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a42.png)
 
-1. Review the output:  
+3. Review the output:  
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a43.png)
 
@@ -277,7 +280,7 @@ You will now create a new topic in your primary agent that triggers whenever a u
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a44.png)
 
-1. Paste the following information in the topic:  
+2. Paste the following information in the topic:  
 
     **Name**- `Handoff to Secondary Agent`
 
@@ -287,21 +290,21 @@ You will now create a new topic in your primary agent that triggers whenever a u
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a45.png)
 
-1. Click **+** to add a new node.
+3. Click **+** to add a new node.
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a46.png)
 
-1. Select **Send a Message** to add a message node.
+4. Select **Send a Message** to add a message node.
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a47.png)
 
-1. In the Message description box, paste the following information:
+5. In the Message description box, paste the following information:
   
     `That question is outside my area. I'm connecting you to the HR & Payroll Agent who can help with that — one moment please`
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a48.png)
   
-1. Click Save and **Publish** to save the node and publish the setting again.
+6. Click Save and **Publish** to save the node and publish the setting again.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a49.png)
 
@@ -310,17 +313,17 @@ You will now create a new topic in your primary agent that triggers whenever a u
 
 ### Task 2: Configure the Secondary Agent
 
-Now, we will create a lightweight secondary agent to handles the out-of-scope queries using multi-agent connections.
+Now, we will create a lightweight secondary agent to handle the out-of-scope queries using multi-agent connections.
 
 1. In Copilot Studio, select **Agents** from the left navigation bar and then select **+Create blank agent**.
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a51.png)
 
-1. Enter the agent name: +++HR & Payroll Assistant+++. Click **Create**
+2. Enter the agent name: +++HR & Payroll Assistant+++. Click **Create**
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a52.png)
 
-1. In the **Instructions** field, click **Edit** and then paste the following instructions:
+3. In the **Instructions** field, click **Edit** and then paste the following instructions:
 
     `You are the HR & Payroll Assistant. You handle queries specifically related to store operations. Use only verified content from your connected sources. Always cite source and section. If a query falls outside your scope, say: "That's outside my remit. Please contact the appropriate team`
   
@@ -328,31 +331,23 @@ Now, we will create a lightweight secondary agent to handles the out-of-scope qu
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a53.png)
 
-1. In the Knowledge section, Click **+Add Knowledge** to add knowledge to the agent. add the relevant HR document form C:\Labfiles\Lab6-Lab files\HR Document You save it on your **SharePoint** site, and paste the **URL** here. Or you can also upload the file by using “**Add knowledge**” section.
+4. In the Knowledge section, Click **+Add Knowledge** to add knowledge to the agent. Add the relevant HR document directly from C:\Labfiles\Lab6-Lab files\HR Document. Or Save it on your **SharePoint** site and paste the **URL** here. 
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a54.png)
   
-1. Here we are using **SharePoint** to add knowledge.
+5. Here we are using **SharePoint** to add knowledge.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a55.png)
   
-1. Select **Browse items->More places->ZavaSite**
+6. Paste the URL of the HR document from SharePoint
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a56.png)
+    ![](./media/bb18.png)
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a57.png)
+7. Click **Add to agent**.
+   
+   ![](./media/bb19.png)
 
-1. Select **HR Document** and then select **Confirm selection**
-
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a58.png)
-
-1. Click **Add to agent**.
-
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a59.png)
-
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a60.png)
-
-1. Select **Publish** to publish the secondary agent.
+8. Select **Publish** to publish the secondary agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a61.png)
 
@@ -365,27 +360,27 @@ Now, we will create a lightweight secondary agent to handles the out-of-scope qu
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a63.png)
 
-1. In the **Agent section**, select **+Add**.
+2. In the **Agent section**, select **+Add**.
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/image45.png)
 
-1. Select the **HR & Payroll Assistant** from the list.
+3. Select the **HR & Payroll Assistant** from the list.
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/image46.png)
 
-1. Paste the following description in the description box and then **disable** pass the converstion history to the agent:
+4. Paste the following description in the description box and then **disable** passing the conversation history to the agent:
   
     +++Use this agent when users ask about HR or payroll matters, including payslips, leave balances, salary deductions, attendance, tax forms, employee benefits, or HR policy questions. Routes employee-related workforce support queries to the HR & Payroll Assistant for accurate resolution+++ Click **Add and configure**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a64.png)
 
-1. Scroll down and move to the completion step, paste the following message to display:  
+5. Scroll down and move to the completion step, select **Send a specific response** and paste the following message to display:  
   
     `Your request relates to HR and payroll support. Transferring you now to the HR & Payroll Assistant for accurate assistance`
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/image48.png)
+    ![](./media/bb20.png)
 
-1. Select **Publish**(twice) to publish the agent.
+6. Select **Publish**(twice) to publish the agent.
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/image49.png)
 
@@ -400,7 +395,7 @@ With both agents published, validate the complete handoff flow using the test sc
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a65.png)
 
-1. Review the output:  
+2. Review the output:  
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a66.png)
 
