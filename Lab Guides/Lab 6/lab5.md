@@ -167,7 +167,7 @@ Patricia Gray (Regional operations manager) is seeking for an overview of the op
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%206/media/image13.png)
 
-3. Go to **Expand Navigation** icon to open the menu. Select **Frontline Operations Agent** to open and access the agent.
+3. Go to **Expand Navigation** icon to open the menu. Select **Agents**->**Frontline Operations Agent** to open and access the agent.
 
     ![](./media/img66.png)
 
