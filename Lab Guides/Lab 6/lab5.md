@@ -95,7 +95,7 @@ Patricia logs into Copilot to review Festive Campaign readiness.
 
 5. Expand **navigation pane**, and look for **Agents**->**New Agent**.
 
-    ![](./media/img46.png)
+    ![](./media/img48.png)
 
 6. Click **Skip** to move to configure page.
 
