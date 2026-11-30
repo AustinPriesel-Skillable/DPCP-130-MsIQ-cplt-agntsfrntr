@@ -77,6 +77,7 @@ Patricia logs into Copilot to review Festive Campaign readiness.
 Patricia wants a complete overview of campaign progress for Zava Retail.
 
 1. Before interacting with agent first we will send some demo campaign emails to the current lab user with your email. So the Researcher Agent can access relevant data and produce meaningful insights and summaries. You can get demo campaign emails from **C:\Labfiles\Lab2-Lab** files.
+   >[!Note] Open **Lab2-Lab file** in +++https://word.cloud.microsoft/en-us/+++
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%202/media/image71.png)
 
