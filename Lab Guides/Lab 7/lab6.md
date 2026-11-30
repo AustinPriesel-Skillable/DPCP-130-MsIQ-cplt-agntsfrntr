@@ -122,7 +122,7 @@ With your SharePoint site open and your frontline scenario selected, you will no
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a17.png)
   
-5. Navigate back to the Microsoft Copilot window and under **Knowledge tab** paste the copied URL to add the folder in the agent.
+5. Navigate back to the Microsoft Copilot window and, under **Knowledge tab** paste the copied URL to add the HR Document folder in the agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/a18.png)
 
@@ -191,7 +191,7 @@ The default Instructions field in SharePoint's agent creator is powerful but lim
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%207/media/pp14.png)
 
-   >[!Note] If this page is not open properly, try again.
+   **Note**: If this page is not open properly, try again.
   
 7. Click **Create**.
   
