@@ -4,7 +4,7 @@
 
 ## Lab objectives
 
-In this lab, you explore how Microsoft 365 Copilot enhances the daily workflow of finance professionals by embedding AI assistance directly into Excel, Teams, and Copilot Chat. The lab demonstrates how Copilot accelerates data interpretation, improves collaboration, transforms meeting content into actionable tasks, and helps produce strategic reports that support faster, better-informed business decisions.
+In this lab, you explore how Microsoft Copilot enhances the daily workflow of finance professionals by embedding AI assistance directly into Excel, Teams, and Copilot Chat. The lab demonstrates how Copilot accelerates data interpretation, improves collaboration, transforms meeting content into actionable tasks, and helps produce strategic reports that support faster, better-informed business decisions.
 
 ## Scenario
 
@@ -46,7 +46,7 @@ Complete the following steps in order:
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/m1.png)
 
-1. Enter the following credentials to login into web Excel:
+2. Enter the following credentials to login into web Excel:
 
     - Username - +++@lab.CloudPortalCredential(User1).Username+++
     - TAP Token - +++@lab.CloudPortalCredential(User1).AccessToken+++
@@ -58,21 +58,21 @@ Complete the following steps in order:
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/m4.png)
 
 
-1. Click **Upload a file**.
+3. Click **Upload a file**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/m5.png)
   
-1. Navigate to **C:\Labfiles\Lab7-Lab files** and open the **Zava Home COGS Estimates.xlsx** file.
+4. Navigate to **C:\Labfiles\Lab7-Lab files** and open the **Zava Home COGS Estimates.xlsx** file.
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/m6.png)
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/m7.png)
 
-1. Select the Copilot icon to open Copilot chat.
+5. Select the Copilot icon to open Copilot chat.
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/m8.png)
 
-1. To analyze the dataset, paste the prompt below and select **Send** button:
+6. To analyze the dataset, paste the prompt below and select **Send** button:
   
     ```
     I'm a financial analyst for Zava Retail. I was asked to analyze
@@ -86,7 +86,7 @@ Complete the following steps in order:
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/m9.png)
 
-1. Review the output:
+7. Review the output:
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/m10.png)
 
@@ -99,25 +99,25 @@ In your role as a Financial Analyst for Zava Retail, you joined a meeting with R
 
 1. Navigate to +++https://m365.cloud.microsoft+++, select **App Launcher** in the navigation pane.
   
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/kk1.png)
+    ![](./media/aa21.png)
 
-1. Select **Teams**.  
+2. Select **Teams**.  
   
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/kk2.png)
+    ![](./media/aa22.png)
   
-1. From left navigation list select Copilot to open the Copilot Chat in Teams.
+3. From the left navigation list, select Copilot to open the Copilot Chat in Teams.
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/image8.png)
 
-1. In the Copilot description box, paste the following prompt and select the **Send** button.
+4. In the Copilot description box, paste the following prompt and select the **Send** button.
 
     `Generate a downloadable summary. Review the summary to ensure it includes decisions, next steps, and responsibilities. Ask Copilot to generate a downloadable file for distribution to the meeting participants. Download the document that Copilot generated`
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/m13.png)
+    ![](./media/aa23.png)
 
-1. Review the output:  
+5. Review the output:  
   
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/image10.png)
+    ![](./media/aa24.png)
 
 
 ### Task 2: Creating a Task List
@@ -136,7 +136,7 @@ After reviewing the next steps in the report summary, ask Copilot to generate a 
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/m14.png)
 
-1. Review the output:  
+2. Review the output:  
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/image12.png)
   
@@ -153,10 +153,9 @@ In follow-up to the timeline, ask Copilot to draft a calendar invite for the tea
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/m15.png)
   
-1. Review the output:
+2. Review the output:
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/image14.png)
-
+    ![](./media/aa25.png)
     >[!Note] Generated outputs are non-deterministic and may vary across users, sessions, and environments.
 
 
@@ -168,19 +167,19 @@ This task demonstrates how Copilot Chat can extract, categorize, and structure c
 
 ### Task 1: Create a business perspective summary
 
-1. Navigate back to the Microsoft 365 Copilot home page and select **Work** mode.(Work mode ensures Copilot uses secure internal business context, while Web mode searches public external sources.)
+1. Navigate back to the Microsoft Copilot home page and select **Work** mode.(Work mode ensures Copilot uses secure internal business context, while Web mode searches public external sources.)
   
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/kk3.png)
+    ![](./media/aa26.png)
 
-1. Select the **+ icon** in the prompt field and then select **Upload images and files**.
+2. Select the **+ icon** in the prompt field and then select **Upload images and files**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/kk4.png)
 
-1. Select **Relecloud Business Perspective.docx** file from **C:\Labfiles\Lab7-Lab files**.
+3. Select **Relecloud Business Perspective.docx** file from **C:\Labfiles\Lab7-Lab files**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/m18.png)
 
-1. Paste the following prompt in the prompt field and selec **Send** button to execute the prompt.
+4. Paste the following prompt in the prompt field and select **Send** button to execute the prompt.
   
     ```
     Review the attached Relecloud Business Perspective document and
@@ -192,7 +191,7 @@ This task demonstrates how Copilot Chat can extract, categorize, and structure c
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/kk5.png)
 
-1. Review the output:
+5. Review the output:
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/image17.png)
 
@@ -255,11 +254,10 @@ After reviewing the initial summary, ask Copilot to generate a more comprehensiv
   
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/m20.png)
 
-1. Review the output:
+2. Review the output:
   
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%208/media/image19.png)
-
+    ![](./media/aa27.png)
 
 ## Summary
 
-In this lab, you worked as a Financial Analyst at Zava Retail and used Microsoft 365 Copilot across Excel, Teams, and Copilot Chat to support major business initiatives. In Excel, you analyzed COGS data for the Zava Home product line to identify cost drivers, outliers, and insights for leadership review. In Teams, you summarized finance meeting notes, generated participant-specific task lists, drafted follow-up communications, and supported policy-related documentation. In Copilot Chat, you developed a detailed acquisition analysis of Relecloud, progressing from an initial summary to a comprehensive financial report with visuals and integration planning.
+In this lab, you worked as a Financial Analyst at Zava Retail and used Microsoft Copilot across Excel, Teams, and Copilot Chat to support major business initiatives. In Excel, you analyzed COGS data for the Zava Home product line to identify cost drivers, outliers, and insights for leadership review. In Teams, you summarized finance meeting notes, generated participant-specific task lists, drafted follow-up communications, and supported policy-related documentation. In Copilot Chat, you developed a detailed acquisition analysis of Relecloud, progressing from an initial summary to a comprehensive financial report with visuals and integration planning.
