@@ -578,59 +578,60 @@ In this task, you will take the updated agent who is also now a repairs analyst 
   
 5. Go back to the **M365 copilot page** and do a **refresh** to view the changes.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%209/media/t47.png)
-   Note: If the Create repair starter does not appear, then follow the following steps:
+    ![](./media/img88.png)
+   
+   **Note:** If the Create repair starter does not appear, then follow the following steps:
    1. Remove the existing agent from Microsoft Copilot.
    2. Navigate to +++https://dev.teams.microsoft.com+++/ and delete the existing test app.
    3. Return to VS Code->Open Microsoft 365 Agents Toolkit->Select Lifecycle → Provision.
    4. Wait for all provisioning operations to succeed.
    5. Open Microsoft Copilot, refresh the page. And locate RepairServiceAgent from the Agents menu list.
 
-6. In the **RepairServiceAgent**, start by using the conversation starter **Create repair**.
+7. In the **RepairServiceAgent**, start by using the conversation starter **Create repair**.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%209/media/t48.png)
+    ![](./media/img87.png)
   
-7. Replace the **“\[TO REPLACE\]”** with +++rear camera issue+++ and assign it to me.
+8. Replace the **“\[TO REPLACE\]”** with +++rear camera issue+++ and assign it to me.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%209/media/t49.png)
+    ![](./media/img86.png)
 
-8. The confirmation dialogue, if you notice has more metadata than what you sent, thanks to the new instructions. Proceed to add the item by **confirming** the dialogue.
+9. The confirmation dialogue, if you notice has more metadata than what you sent, thanks to the new instructions. Proceed to add the item by **confirming** the dialogue.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%209/media/t50.png)
+    ![](./media/img85.png)
 
-9. Review the output.
+10. Review the output.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%209/media/t51.png)
-
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%209/media/t52.png)
+    ![](./media/img84.png)
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%209/media/t53.png)
 
-10. Next, you will test the new analytical capability of your agent. Open a new chat by selecting the **New chat** button on the top right corner of your agent.
+11. Next, you will test the new analytical capability of your agent. Open a new chat by selecting the **New chat** button on the top right corner of your agent.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%209/media/t54.png)
+    ![](./media/img83.png)
 
-11. Next, copy the prompt below and paste it to the message box and hit enter to send it.
+12. Next, copy the prompt below and paste it to the message box and hit enter to send it.
   
     `Classify repair items based on title into three distinct categories: Routine Maintenance, Critical, and Low Priority. Then, generate a chart displaying the percentage representation of each category.`
   
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%209/media/t55.png)
+    ![](./media/img82.png)
 
-12. You should get some response similar to below screen. It may vary sometimes.
+13. You should get some response similar to below screen. It may vary sometimes.
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%209/media/t56.png)
+    ![](./media/img81.png)
+    
+    ![](./media/img80.png)
+    
+    ![](./media/img79.png)
+    
+15. Open the link +++https://dev.teams.microsoft.com+++/
 
-    ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%209/media/t57.png)
-
-13. Open the link +++https://dev.teams.microsoft.com+++/
-
-14. Select **Apps** from the left pane.
+16. Select **Apps** from the left pane.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%209/media/image59.png)
 
-15. You will find the **RepairServiceAgent** under Apps.
+17. You will find the **RepairServiceAgent** under Apps.
 
-16. Scroll to the right, click on the **3 dots** and select **Delete**. This needs to be done in order to provision another agent. Since you will be creating another agent in the next lab, this step needs to be done.
+18. Scroll to the right, click on the **3 dots** and select **Delete**. This needs to be done in order to provision another agent. Since you will be creating another agent in the next lab, this step needs to be done.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%209/media/image60.png)
 
