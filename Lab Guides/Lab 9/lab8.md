@@ -585,7 +585,7 @@ In this task, you will take the updated agent who is also now a repairs analyst 
    2. Navigate to +++https://dev.teams.microsoft.com+++/ and delete the existing test app.
    3. Return to VS Code->Open Microsoft 365 Agents Toolkit->Select Lifecycle → Provision.
    4. Wait for all provisioning operations to succeed.
-   5. Open Microsoft Copilot, refresh the page. And locate RepairServiceAgent from the Agents menu list.
+   5. Open Microsoft Copilot +++https://m365.cloud.microsoft/chat+++, refresh the page. And locate RepairServiceAgent from the Agents menu list.
 
 7. In the **RepairServiceAgent**, start by using the conversation starter **Create repair**.
 
