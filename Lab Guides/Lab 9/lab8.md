@@ -337,23 +337,23 @@ In this task, you will test the Repair Service Agent that you just created.
 
 4. Open your web browser and navigate to +++https://m365.cloud.microsoft/chat+++ to open Copilot app and click on **Expand Navigation**.
 
-    ![](./media/imag98.png)
+   ![](./media/imag98.png)
 
 5. Select the **RepairServiceAgent** from the list of **Agents** available in the Microsoft 365 Copilot interface. This will take a while, and you will be able to see a toaster message showing the progress of the task to provision.
 
-    ![](./media/imag97.png)
+   ![](./media/imag97.png)
 
 6. Select the conversation starter **List repairs** and send the prompt.
 
-    [](./media/imag96.png)
+   [](./media/imag96.png)
 
 7. If there is a popup that asks for the connection to the API, select **Allow**.
 
-    [](./media/imag95.png)
+   [](./media/imag95.png)
    
 8. This initiates the conversation with your agent, and you can see the response from the agent with the list of repairs.
 
-    [](./media/imag94.png)
+   [](./media/imag94.png)
 
 
 ## Exercise 2: Enhance Agent capabilities
