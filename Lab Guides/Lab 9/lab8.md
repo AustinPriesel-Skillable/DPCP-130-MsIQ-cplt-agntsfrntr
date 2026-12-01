@@ -345,15 +345,15 @@ In this task, you will test the Repair Service Agent that you just created.
 
 6. Select the conversation starter **List repairs** and send the prompt.
 
-   [](./media/img96.png)
+   ![](./media/img96.png)
 
 7. If there is a popup that asks for the connection to the API, select **Allow**.
 
-   [](./media/img95.png)
+   ![](./media/img95.png)
    
 8. This initiates the conversation with your agent, and you can see the response from the agent with the list of repairs.
 
-   [](./media/img94.png)
+   ![](./media/img94.png)
 
 
 ## Exercise 2: Enhance Agent capabilities
