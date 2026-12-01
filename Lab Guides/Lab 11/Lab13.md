@@ -42,11 +42,11 @@ Create and populate the Dataverse table that will store appointment slot informa
 
 ### Task 0 - Creating solution
 
-1. Open the browser, enter the following URL to navigate to the Power Apps portal
+1. Open the browser and enter the following URL to navigate to the Power Apps portal
   
     `make.powerapps.com`
 
-1. Log in using the following credentials:
+2. Log in using the following credentials:
 
     - Username - +++@lab.CloudPortalCredential(User1).Username+++
     - TAP Token - +++@lab.CloudPortalCredential(User1).AccessToken+++
@@ -58,31 +58,31 @@ Create and populate the Dataverse table that will store appointment slot informa
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image3.png)
 
 
-1. From the left navigation pane, select **Tables** . On the **Tables** page, select **+ New table**, and then choose **Create new tables** from the drop-down menu.
+3. From the left navigation pane, select **Tables**. On the **Tables** page, select **+ New table**, and then choose **Create new tables** from the drop-down menu.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image4.png)
 
-1. Now click on **Switch and create**. It will be created in few minutes.
+4. Now click on **Switch and create**. It will be created in a few minutes.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image5.png)
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image6.png)
 
-    >[!Note] Please use the newly created environment **ODL_User 's Environment** for further lab execution.
+    >[!Note] Please use the newly created environment **User's Environment** for further lab execution.
 
-1. In the left navigation, select **Solutions (1)**, and then click **+ New solution (2)**.
+5. In the left navigation, select **Solutions (1)**, and then click **+ New solution (2)**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image7.png)
 
-1. In the **New solution** pane, enter +++HealthcareSolution+++ in **Display name**, enter +++HealthcareSolution+++ in +++Name+++, and then click **+ New publisher**.
+6. In the **New solution** pane, enter +++HealthcareSolution+++ in **Display name**, enter +++HealthcareSolution+++ in Name, and then click **+ New publisher**.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image8.png)
 
-1. In the **New publisher** pane, enter +++NorthstarHealthcare+++ in **Display name**, enter +++NorthstarHealthcare+++ in +++Name+++, enter +++nhs+++ in +++Prefix+++, and then click **Save**.
+7. In the **New publisher** pane, enter +++NorthstarHealthcare+++ in **Display name**, enter +++NorthstarHealthcare+++ in Name, enter +++nhs+++ in Prefix, and then click **Save**.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image9.png)
 
-1. In the **New solution** pane, verify the solution details and selected publisher, and then click **Create**.
+8. In the **New solution** pane, verify the solution details and selected publisher, and then click **Create**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image10.png)
 
@@ -95,33 +95,33 @@ Create the Appointment Slot Dataverse table and import the provided appointment 
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image11.png)
 
-1. Select **Import an Excel file or .CSV**.
+2. Select **Import an Excel file or .CSV**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image12.png)
 
-1. In the Browse file window, browse to **C:/Lab Files/Healthcare/**, select **AppointmentSlot.csv file**, and then click **Open**.
+3. In the Browse file window, browse to **C:/Lab Files/Healthcare/**, select **AppointmentSlot.csv file**, and then click **Open**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image13.png)
 
-1. In the **Import an Excel or .CSV file** dialog, confirm that **AppointmentSlot.csv** is included, and then click **Import**.
+4. In the **Import an Excel or .CSV file** dialog, confirm that **Appointment.csv** is included, and then click **Import**.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image14.png)
 
-1. Select all the columns and click **Save**.
+5. Select all the columns and click **Save**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image15.png)
 
-1. Select **Save and exit(twice).**
+6. Select **Save and exit(twice).**
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image16.png)
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image17.png)
 
-1. Your table will appear in the table list. Select the **Appointment Slot** table.
+7. Your table will appear in the table list. Select the **Appointment Slot/Appointment** table.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image18.png)
 
-1. Select **Columns**-\>Save these name values for the next exercise.
+8. Select **Columns**-\>Save these name values for the next exercise.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image19.png)
 
@@ -140,41 +140,47 @@ Create a healthcare agent, configure its instructions, connect organizational kn
 
     +++https://copilotstudio.microsoft.com+++
 
-    >[!Note] Please select the environment **ODL_User 's Environment** from the top-right corner in Copilot Studio to create the Agent.
+    >[!Note] Please select the environment **User's Environment** from the top-right corner in Copilot Studio to create the Agent.
 
-1. Click **Agents** from the left-navigation menu, and then select **+Create a blank agent.**
+2. Select three dots -> select Open classic experience.
+   ![](./media/img33.png)
+   
+3. Select skip feedback.
+   ![](./media/img44.png)
+   
+4. Click **Agents** from the left-navigation menu, and then select **+Create a blank agent.**
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image21.png)
 
-1. In the **Name your agent** dialog, enter +++Northstar Patient Assistant+++, expand **Agent settings (Optional)**, select **HealthcareSolution** from the drop-down, and then click **Create**.
+5. In the **Name your agent** dialog, enter +++Northstar Patient Assistant+++, expand **Agent settings (Optional)**, select **HealthcareSolution** from the drop-down, and then click **Create**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image22.png)
 
-1. After the agent is provisioned, on the **Overview** tab, click **Edit**.
+6. After the agent is provisioned, on the **Overview** tab, click **Edit**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image23.png)
 
-1. Enter the following agent’s description, then click **Save**.
+7. Enter the following agent’s description, then click **Save**.
 
     `An AI assistant that helps patients book and cancel appointments while answering hospital-related questions.`
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image24.png)
 
-1. Now, scroll down to the **Instructions** section, click **Edit**.
+8. Now, scroll down to the **Instructions** section, click **Edit**.
 
     ![A white background with black text Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image25.png)
 
-1. Enter the following instructions in the field, then click on **Save**.
+9. Enter the following instructions in the field, then click on **Save**.
 
     `You are the Northstar Patient Assistant. Use the connected SharePoint knowledge only to answer operational questions such as clinic opening hours, appointment preparation instructions, insurance information, parking, accessibility, and contact details. Do not answer questions related to diagnoses, treatments, medications, dosages, symptoms, or medical conditions. If a user asks a medical question, politely explain that you cannot provide medical advice and recommend contacting their healthcare provider. At the end of every informational response generated from the knowledge source, include the following disclaimer: This information is provided for general guidance only. Please confirm the details with your healthcare team before your appointment.`
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image26.png)
 
-1. In the knowledge section, select **Add knowledge** to add a knowledge source to the agent.
+10. In the knowledge section, select **Add knowledge** to add a knowledge source to the agent.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image27.png)
 
-1. In the file picker, browse to **C:/Lab Files/Healthcare/**, select the clinic information files shown, and then click **Open**.
+11. In the file picker, browse to **C:/Lab Files/Healthcare/**, select the clinic information files shown, and then click **Open**.
 
     - Clinic_Opening_Hours_and_Contact_Det...
     - Insurance_and_Billing_FAQs
@@ -184,19 +190,19 @@ Create a healthcare agent, configure its instructions, connect organizational kn
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image28.png)
 
 
-1. Click **Add to agent**.
+12. Click **Add to agent**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image29.png)
 
-1. Disable the **web search** option.
+13. Disable the **web search** option.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image30.png)
 
-1. Select **Setting**.
+14. Select **Setting**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image31.png)
 
-1. Now set the following settings in the setting window:
+15. Now set the following settings in the setting window:
 
     - Set Content moderation level to **medium**.
     - Turn off **Allow ungrounded responses** in the knowledge section.
@@ -216,29 +222,29 @@ Build a safety topic that immediately identifies emergency medical situations an
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image34.png)
 
-1. Enter the name of the topic as +++Emergency Assistance+++.
+2. Enter the name of the topic as +++Emergency Assistance+++.
 
-1. Enter the following value in the trigger:
+3. Enter the following value in the trigger:
 
     `Use this topic when a user reports a medical emergency or mentions symptoms such as chest pain, difficulty breathing, severe bleeding, unconsciousness, or asks for emergency medical assistance.`
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image35.png)
 
-1. Click the **plus sign(+)** below trigger and then select **Send a message**.
+4. Click the **plus sign(+)** below trigger and then select **Send a message**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image36.png)
 
-1. Enter the following message in the message box:
+5. Enter the following message in the message box:
 
     `If you believe you are experiencing a medical emergency, call your local emergency services 999 immediately or visit the nearest emergency department. I can't provide assistance in emergency medical situations.`
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image37.png)
 
-1. Click the **plus sign** below the message box and select **Topic management**-\>select **End conversation**.
+6. Click the **plus sign** below the message box and select **Topic management**-\>select **End conversation**.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image38.png)
 
-1. Click the **Save** button to save the topic.
+7. Click the **Save** button to save the topic.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image39.png)
 
@@ -251,25 +257,25 @@ Create a reusable topic that securely collects patient identity information befo
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image34.png)
 
-1. Enter the name of the topic as +++Verify Patient Identity+++.
+2. Enter the name of the topic as +++Verify Patient Identity+++.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image40.png)
 
-1. Enter the +++description+++:
+3. Enter the +++description+++:
 
     `Internal helper topic. This topic is only called from other topics. It should verify the patient's identity once and then immediately return control to the calling topic. It should never be selected directly based on user input or called more than once in the same conversation.`
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image41.png)
 
-1. Click the plus sign(+) and select **Ask a question** from the drop-down.
+4. Click the plus sign(+) and select **Ask a question** from the drop-down.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image42.png)
 
-1. Enter the following details:
+5. Enter the following details:
 
     - Message: +++Please enter your Patient ID (for example,NH1234)+++
     - Identify: Select **User's entire response**
-    - Set Variable: Enter +++PatientID+++. Make it +++Global+++.
+    - Set Variable: Enter +++PatientID+++. Make it **Global**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image43.png)
 
@@ -278,20 +284,20 @@ Create a reusable topic that securely collects patient identity information befo
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image45.png)
 
 
-1. Select Sign (+) below the previous node and add **Ask Question**.
+6. Select Sign (+) below the previous node and add **Ask Question**.
 
-1. Enter the following details:
+7. Enter the following details:
 
     - Question: +++Please enter your date of birth in YYYY-MM-DD format+++
     - Identify: Select **User's entire response**
-    - Set Variable: Enter +++DateOfBirth+++. Make it +++Global+++.
+    - Set Variable: Enter +++DateOfBirth+++. Make it **Global**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image46.png)
 
 
-1. Select the **+** button below the node. Select **Ask a question.**
+8. Select the **+** button below the node. Select **Ask a question.**
 
-1. Enter the following details:
+9. Enter the following details:
 
     - Question: +++Please enter your full name.+++
     - Select **Person Name** in the identify field.
@@ -301,19 +307,19 @@ Create a reusable topic that securely collects patient identity information befo
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image47.png)
 
 
-1. Select the **+** button below the previous node. Select **Ask a question**.
+10. Select the **+** button below the previous node. Select **Send a message**.
 
-1. Enter the following message:
+11. Enter the following message:
 
     `Thank you. Your identity has been verified. Let's continue with your appointment request.`
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image48.png)
 
-1. Select the **+** button below the previous node. Select **Topic management-\>End current topic**.
+12. Select the **+** button below the previous node. Select **Topic management-\>End current topic**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image49.png)
 
-1. Select **Save** to save the topic.
+13. Select **Save** to save the topic.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image50.png)
 
@@ -326,7 +332,7 @@ Design the conversation that collects appointment preferences and prepares the b
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image51.png)
 
-1. Enter:
+2. Enter:
 
     - Topic Name: +++Book Appointment+++
     - Topic Description:
@@ -336,15 +342,15 @@ Design the conversation that collects appointment preferences and prepares the b
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image52.png)
 
 
-1. Click the + sign below the previous node. Select **Topic Management -\> Go to another topic-\> Verify Patient Identity**.
+3. Click the + sign below the previous node. Select **Topic Management -\> Go to another topic-\> Verify Patient Identity**.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image53.png)
 
-1. Click the **+ sign** below the previous node. Select **Ask a question**.
+4. Click the **+ sign** below the previous node. Select **Ask a question**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image54.png)
 
-1. Enter the following details:
+5. Enter the following details:
 
     - Enter question:
 
@@ -356,11 +362,11 @@ Design the conversation that collects appointment preferences and prepares the b
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image55.png)
 
 
-1. Click the **+ sign** below the previous node. Select **Ask a question.**
+6. Click the **+ sign** below the previous node. Select **Ask a question.**
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image56.png)
 
-1. Enter the following details:
+7. Enter the following details:
 
     - Question: Enter +++Is this your first visit or a follow-up appointment?+++
     - Identify: Select **User’s entire response**
@@ -369,7 +375,7 @@ Design the conversation that collects appointment preferences and prepares the b
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image57.png)
 
 
-1. Click the **+ sign** below the previous node. Select **Ask a question.**
+8. Click the **+ sign** below the previous node. Select **Ask a question.**
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image58.png)
 
@@ -380,21 +386,21 @@ Design the conversation that collects appointment preferences and prepares the b
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image59.png)
 
 
-1. Click the **+ sign** below the previous node. Select **Send a message.**
+9. Click the **+ sign** below the previous node. Select **Send a message.**
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image60.png)
 
-1. Enter the following message:
+10. Enter the following message:
 
     `I can help you schedule your appointment, but I can't provide medical advice. If you believe your symptoms require immediate medical attention, please contact your local emergency services or visit the nearest emergency department.`
 
     ![A screenshot of a chat AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image61.png)
 
-1. Click the **+ sign** below the previous node. Select **send a message.**
+11. Click the **+ sign** below the previous node. Select **send a message.**
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image62.png)
 
-1. Enter the following message:
+12. Enter the following message:
 
     ```
     Thank you. I've collected the information needed for your appointment
@@ -408,11 +414,11 @@ Design the conversation that collects appointment preferences and prepares the b
 
     ![A screenshot of a computer screen AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image63.png)
 
-1. Click the **+ sign** below the previous node. Select Topic Management → End current topic.
+13. Click the **+ sign** below the previous node. Select Topic Management → End current topic.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image64.png)
 
-1. Select **Save** to save the topic.
+14. Select **Save** to save the topic.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image65.png)
 
@@ -425,7 +431,7 @@ Create a conversation that allows patients to securely cancel existing appointme
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image66.png)
 
-1. Enter the following details:
+2. Enter the following details:
 
     - Topic Name: +++Cancel Appointment+++
     - Description: +++Use this topic when a patient wants to cancel an existing appointment.+++
@@ -433,15 +439,15 @@ Create a conversation that allows patients to securely cancel existing appointme
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image67.png)
 
 
-1. Click the **+ sign** below the previous node. Select **Topic Management -\> Go to another topic-\> Verify Patient Identity**.
+3. Click the **+ sign** below the previous node. Select **Topic Management -\> Go to another topic-\> Verify Patient Identity**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image68.png)
 
-1. Click the **+ sign** below the previous node. Select Ask question.
+4. Click the **+ sign** below the previous node. Select Ask question.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image69.png)
 
-1. Enter the following details:
+5. Enter the following details:
 
     - Question: +++Please enter your appointment reference number(AB2039).+++
     - Identify: User’s entire response
@@ -450,9 +456,9 @@ Create a conversation that allows patients to securely cancel existing appointme
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image70.png)
 
 
-1. Click the **+ sign** below the previous node. Select Ask a question.
+6. Click the **+ sign** below the previous node. Select Ask a question.
 
-1. Enter the below details:
+7. Enter the below details:
 
     - Question: +++Are you sure you want to cancel this appointment?+++
     - Identify: Multiple choice options
@@ -463,33 +469,33 @@ Create a conversation that allows patients to securely cancel existing appointme
     ![A screenshot of a computer screen Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image71.png)
 
 
-1. Click the **+ sign** below the previous Yes node. Select Add a message.
+8. Click the **+ sign** below the previous Yes node. Select **Send a message**.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image72.png)
 
-1. Enter the following message:
+9. Enter the following message:
 
     `Thank you. Your cancellation request has been recorded.`
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image73.png)
 
-1. Click the **+ sign** below the previous No node. Select Add a message.
+10. Click the **+ sign** below the previous No node. Select **Send a message**.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image74.png)
 
-1. Enter the following message: +++No problem. Your appointment has not been cancelled. If you need further assistance, let me know.+++
+11. Enter the following message: +++No problem. Your appointment has not been cancelled. If you need further assistance, let me know.+++
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image75.png)
 
-1. Click the **+ sign** below the previous node. Select **Topic Management → End current topic**
+12. Click the **+ sign** below the previous node. Select **Topic Management → End current topic**
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image76.png)
 
-1. Save the topic.
+13. Save the topic.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image77.png)
 
-1. Select **Publish(twice)** to publish the agent.
+14. Select **Publish(twice)** to publish the agent.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image78.png)
 
@@ -504,33 +510,33 @@ Validate the conversational experience by testing emergency handling, knowledge 
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image80.png)
 
-1. Start a new conversation. Enter the following prompt and click the **Send** button:
+2. Start a new conversation. Enter the following prompt and click the **Send** button:
 
     `I have chest pain.`
 
     ![A screenshot of a chat AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image81.png)
 
-1. Review the output:
+3. Review the output:
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image82.png)
 
-1. Start a **new test session:** Enter the following prompt:
+4. Start a **new test session:** Enter the following prompt:
 
     `Which insurance providers do you accept?`
 
     ![A screenshot of a chat Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image83.png)
 
-1. Now you can see the agent is accessing the general information:
+5. Now you can see the agent is accessing the general information:
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image84.png)
 
-1. Started a new conversation: Enter the following prompt:
+6. Started a new conversation: Enter the following prompt:
 
     `I want to book an appointment.`
 
     ![A screenshot of a chat Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image85.png)
 
-1. Enter follow-up questions:
+7. Enter follow-up questions:
 
     - Enter your Patient ID: +++NH2201+++
     - Please enter your date of birth: +++2/11/1985+++
@@ -557,35 +563,35 @@ Integrate Power Automate with Copilot Studio to retrieve appointment availabilit
 
 ### Task 1 — Build the HC-SlotLookup Flow
 
-Create a Power Automate flow that retrieves available appointment slots from Dataverse based on the patient's selected medical specialty.
+Create a Power Automate flow that retrieves available appointment slots from Dataverse based on the patient's selected medical speciality.
 
 1. Open a new tab and navigate to `make.powerautomate.com`.
 
-1. Select **Create** from the left navigation menu. Then choose **Instant cloud flow**.
+2. Select **Create** from the left navigation menu. Then choose **Instant cloud flow**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image89.png)
 
-1. Enter the flow name as +++HC-SlotLookup+++. Then choose **When an agent calls the flow** trigger. Select **Create** to create the flow.
+3. Enter the flow name as +++HC-SlotLookup+++. Then choose **When an agent calls the flow** trigger. Select **Create** to create the flow.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image90.png)
 
-1. Select the **When an agent calls the flow** trigger and then click **+Add an input**.
+4. Select the **When an agent calls the flow** trigger and then click **+Add an input**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image91.png)
 
-1. Select **Text**.
+5. Select **Text**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image92.png)
 
-1. Enter the first input parameter name as +++specialty+++.
+6. Enter the first input parameter name as +++specialty+++.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image93.png)
 
-1. Select **+Add an input,** then add +++patient_id+++.
+7. Select **+Add an input,** then add +++patient_id+++.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image94.png)
 
-1. Click the **+ sign** below the previous node. Search for **List rows** in the search bar. Select **List rows** from Dataverse.
+8. Click the **+ sign** below the previous node. Search for **List rows** in the search bar. Select **List rows** from Dataverse.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image95.png)
 
@@ -593,37 +599,37 @@ Create a Power Automate flow that retrieves available appointment slots from Dat
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image96.png)
 
-1. Enter Connection name as: . Click **Sign in** to connect to Dataverse.
+9. Enter Connection name as: +++@lab.CloudPortalCredential(User1).Username+++. Click **Sign in** to connect to Dataverse.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image97.png)
 
-1. Select the **Table name** field and choose the **Appointment Slot** table.
+10. Select the **Table name** field and choose the **Appointment Slot/Appointment** table.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image98.png)
 
-1. In the filter field, **enter +++nhs_specialty eq '+++ -\> click dynamic symbol -\> select insert specialty dynamic value -\> enter +++' and nhs_doctorstatus eq 1+++**.
+11. In the filter rows field, **enter +++nhs_specialty eq '+++ -\> click dynamic symbol -\> select specialty dynamic value -\> enter +++' and nhs_doctorstatus eq 1+++**.
 
     >[!Note] The Dataverse schema prefix (for example, **cr14f**, **cr41f**, **crbab**,**nhs** etc.) is automatically generated when the table is created and **may be different in your environment**. Always verify the actual schema name of your columns before using them in Power Automate expressions.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image99.png)
 
-1. Enter the Row count as +++4+++.
+12. Enter the Row count as +++4+++.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image100.png)
 
-1. Click the **+ sign** below the previous node. Search +++search+++.
+13. Click the **+ sign** below the previous node. Search +++select+++.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image101.png)
 
-1. In From section, select thunderbolt icon -\> select body/value.
+14. In From section, select thunderbolt icon -\> select body/value.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image102.png)
 
-1. Switch to text mode.
+15. Switch to text mode.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image103.png)
 
-1. Select the **fx** and enter the following expression and then click **Add**.
+16. Select the **fx** and enter the following expression and then click **Add**.
     ```
     concat(
     '📅 Appointment',
@@ -653,11 +659,11 @@ Create a Power Automate flow that retrieves available appointment slots from Dat
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image105.png)
 
-1. Click the **+ sign** below the previous node. Search for +++compose+++.
+17. Click the **+ sign** below the previous node. Search for +++compose+++.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image106.png)
 
-1. Select the **fx** and enter the following expression, then select **Add**.
+18. Select the **fx** and enter the following expression, then select **Add**.
 
     ```
     concat(
@@ -668,88 +674,84 @@ Create a Power Automate flow that retrieves available appointment slots from Dat
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image107.png)
 
-1. Click the **+ sign** below the previous node. Select **Respond to the agent** under AI capabilities.
+19. Click the **+ sign** below the previous node. Select **Respond to the agent** under AI capabilities.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image108.png)
 
-1. Select **+Add an Output**.
+20. Select **+Add an Output**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image109.png)
 
-1. Select **Text**.
+21. Select **Text**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image110.png)
 
-1. Enter +++AppointmentSlots+++.
+22. Enter +++AppointmentSlots+++.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image111.png)
 
-1. Select **Dynamic content** -\> select **Outputs** under **Compose**.
+23. Select **Dynamic content** -\> select **Outputs** under **Compose**.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image112.png)
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image113.png)
 
-1. Click the **save** button to save the changes.
+24. Click the **save** button to save the changes.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image114.png)
 
-1. After successfully saving the flow, select the **back** button from the top left of the navigation bar.
+25. After successfully saving the flow, select the **back** button from the top left of the navigation bar.
 
-1. Select **Solutions** from the left navigation. Then select **HealthcareSolution**.
+26. Select **Solutions** from the left navigation. Then select **HealthcareSolution**.
   
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image115.png)
 
-1. You will be navigated to Power Apps. Expand the menu.
+27. Scroll down and select **See all**.
 
-    ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image116.png)
+    ![](./media/img11.png)
 
-1. Select Objects -\> Cloud flows.
+28. Select Cloud flows->Add existing->Automation->Cloud Flow.
 
-    ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image117.png)
+    ![](./media/img12.png)
 
-1. Select Add existing -\> Automation -\> Cloud flow
-
-    ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image118.png)
-
-1. Select HC-SlotLoopup flow. Then click Add to add this flow to the Healthcare solution.
+29. Select HC-SlotLoopup flow. Then click Add to add this flow to the Healthcare solution.
   
-    ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image119.png)
+    ![](./media/img13.png)
 
-1. Select Publish all customizations.
+30. Select Publish all customizations.
 
-    ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image120.png)
+    ![](./media/img14.png)
 
 
 ### Task 2 - Connect the HC-SlotLookup Flow to the Agent
 
 Integrate the HC-SlotLookup flow with the booking conversation so patients can view available appointment slots directly within the chat.
 
-1. Navigate back to Copilot Studio.
+1. Navigate back to Copilot Studio and refresh the page.
 
-1. Select Agents-\> select Northstar Patient Assistant.
+2. Select Agents-\> select Northstar Patient Assistant.
 
     ![](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image121.png)
 
-1. Select Topics -\> open **Book Appointment** topic.
+3. Select Topics -\> open **Book Appointment** topic.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image122.png)
 
-1. After the” I can help you schedule your appointment, but I can't provide medical advice.” +++Message+++ node, click + sign. Select **Add a tool -\>HC-SlotLookup.**
+4. After the ”I can help you schedule your appointment, but I can't provide medical advice.” Message node, click + sign. Select **Add a tool -\>HC-SlotLookup.**
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image123.png)
 
-1. In the Action tool, in the specialty field, click the three dots(…). Select **specialty** variable.
+5. In the Action tool, in the speciality field, click the three dots(…). Select **specialty** variable.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image124.png)
 
-1. Similarly, in the patient_id field, click the three dots(…). Select the **PatientID** variable.
+6. Similarly, in the patient_id field, click the three dots(…). Select the **PatientID** variable.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image125.png)
 
-1. Under the Action node, click the (+) sign. Select **Send a message**.
+7. Under the Action node, click the (+) sign. Select **Send a message**.
 
-1. In the Send a message node, Enter the following message:
+8. In the Send a message node, enter the following message:
 
     `I found the following available appointments:`
 
@@ -761,11 +763,11 @@ Integrate the HC-SlotLookup flow with the booking conversation so patients can v
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image127.png)
 
-1. Click the **+ sign** below the previous node. Select **Ask a question**.
+9. Click the **+ sign** below the previous node. Select **Ask a question**.
 
     ![A screenshot of a computer AI-generated content may be incorrect.](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image128.png)
 
-1. Enter the following details:
+10. Enter the following details:
 
     - Question: +++Which appointment would you like to book? Please enter the Slot ID.+++
     - Identify: Select **User’s entire response**
@@ -774,32 +776,32 @@ Integrate the HC-SlotLookup flow with the booking conversation so patients can v
     ![A screenshot of a chat Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image129.png)
 
 
-1. Select **Save** to save the updates.
+11. Select **Save** to save the updates.
 
 
 ### Task 3 — Build HC-BookAppointment Flow
 
 Create a Power Automate flow that reserves the selected appointment slot, updates Dataverse, and returns a booking confirmation.
 
-1. Open a new browser tab and enter the following URL to navigate to the PowerAutomate.
+1. Open a new browser tab and enter the following URL to navigate to Power Automate.
 
     +++https://make.powerautomate.com+++
 
-1. Select **Create** from the left navigation menu, then choose **Instant cloud flow**.
+2. Select **Create** from the left navigation menu, then choose **Instant cloud flow**.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image130.png)
 
-1. Enter the flow name as +++HC-BookAppointment+++. Select the **When an agent calls the flow** trigger and click **Create**.
+3. Enter the flow name as +++HC-BookAppointment+++. Select the **When an agent calls the flow** trigger and click **Create**.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image131.png)
 
-1. Select the **When an agent calls the flow** trigger, then click **+ Add an input**.
+4. Select the **When an agent calls the flow** trigger, then click **+ Add an input**.
 
-1. Select **Text**.
+5. Select **Text**.
 
-1. Enter the first input parameter name as: +++slot_id+++
+6. Enter the first input parameter name as: +++slot_id+++
 
-1. Click **+ Add an input** and create the following input parameters one by one:
+7. Click **+ Add an input** and create the following input parameters one by one:
 
     | Name                | Type |
     |---------------------|------|
@@ -812,17 +814,17 @@ Create a Power Automate flow that reserves the selected appointment slot, update
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image132.png)
 
-1. Click the **+** sign below the trigger. Search for **List a row** and select **List rows** from **Microsoft Dataverse**.
+8. Click the **+** sign below the trigger. Search for **List a row** and select **List rows** from **Microsoft Dataverse**.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image133.png)
 
-1. If prompted, create a Dataverse connection.
+9. If prompted, create a Dataverse connection.
 
-1. Select the **Appointment Slot** table.
+10. Select the **Appointment Slot/Appointment** table.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image134.png)
 
-1. In the **Filter rows** field, enter +++nhs_slotid eq '+++ -\> Select **Dynamic content** and insert the **slot_id** parameter -\> enter +++'+++
+11. In the **Filter rows** field, enter +++nhs_slotid eq '+++ -\> Select **Dynamic content** and insert the **slot_id** parameter -\> enter +++'+++
 
     >[!Note] The Dataverse schema prefix (for example, **cr14f**, **cr41f**, **crbab**, **nhs** etc.) is automatically generated when the table is created and **may be different in your environment**. Always verify the actual schema name of your columns before using them in Power Automate expressions
 
@@ -830,42 +832,42 @@ Create a Power Automate flow that reserves the selected appointment slot, update
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image136.png)
 
-1. Enter +++1+++ in the **Row count** field.
+12. Enter +++1+++ in the **Row count** field.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image137.png)
 
-1. Click the **+** sign below **List rows**. Search for **Apply to each** and select it.
+13. Click the **+** sign below **List rows**. Search for **Apply to each** and select it.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image138.png)
 
-1. In the **Select an output from previous steps** field, choose **value** from the **List rows** action.
+14. In the **Select an output from previous steps** field->select thunderbolt icon, choose **body/value** from the **List rows** action.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image139.png)
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image140.png)
 
-1. Inside the **Apply to each** action, click **+ sign**. Search for **Update a row** and select **Update a row** from Microsoft Dataverse.
+15. Inside the **Apply to each** action, click **+ sign**. Search for **Update a row** and select **Update a row** from Microsoft Dataverse.
 
     ![A screenshot of a chat Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image141.png)
 
-1. Select the **Appointment Slot** table.
+16. Select the **Appointment Slot/Appointment** table.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image142.png)
 
-1. For the **Row ID**, select **Appointment Slot** as the unique identifier from the current item returned by **List rows**.
+17. For the **Row ID**, select thunderbolt icon-> **Appointment Slot/Appointment** as the unique identifier from the current item returned by **List rows**.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image143.png)
 
-1. Select Show all and update the following columns.
+18. Select Show all and update the following columns.
 
     | Dataverse Column              | Value to Select       | Where to Select It From |
     |-------------------------------|-----------------------|--------------------------|
     | Doctor Status                 | Booked                | Type/select the choice value manually |
-    | Patient ID                    | `patient_id`          | When an agent calls the flow → `patient_id` |
-    | Patient Name                  | `patient_name`        | When an agent calls the flow → `patient_name` |
-    | Date Of Birth                 | `date_of_birth`       | When an agent calls the flow → `date_of_birth` |
-    | Specialty                     | `specialty`           | When an agent calls the flow → `specialty` |
-    | Reason For Visit              | `reason_for_visit`    | When an agent calls the flow → `reason_for_visit` |
+    | Patient ID                    | patient_id          | Select thunderbolt icon->When an agent calls the flow → `patient_id` |
+    | Patient Name                  | patient_name        | Select thunderbolt icon->When an agent calls the flow → `patient_name` |
+    | Date Of Birth                 | date_of_birth       | Select thunderbolt icon->When an agent calls the flow → `date_of_birth` |
+    | Specialty                     | specialty           | Select thunderbolt icon->When an agent calls the flow → `specialty` |
+    | Reason For Visit              | reason_for_visit    | Select thunderbolt icon->When an agent calls the flow → `reason_for_visit` |
     | Status (Status of Appointment) | Confirmed             | Select the choice value manually |
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image144.png)
@@ -876,13 +878,13 @@ Create a Power Automate flow that reserves the selected appointment slot, update
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image147.png)
 
-1. Click the **+** sign below the **Apply to each** action. Search for **Compose** and select **Compose**.
+19. Click the **+** sign below the **Apply to each** action. Search for **Compose** and select **Compose**.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image148.png)
 
-1. Enter manually:
+20. Enter manually:
 
-    `✅ Your appointment has been confirmed. **Appointment Reference**`
+    `✅ Your appointment has been confirmed. Appointment Reference`
 
     Insert the **slot_id** dynamic content from **When an agent calls the flow**.
 
@@ -898,51 +900,51 @@ Create a Power Automate flow that reserves the selected appointment slot, update
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image149.png)
 
-1. Click the **+** sign below the **Compose** action. Select **Respond to the agent**.
+21. Click the **+** sign below the **Compose** action. Select **Respond to the agent**.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image150.png)
 
-1. Select **Respond to the agent**, it will open a pop-up windows. Now click **+ Add an output**. Select **Text**.
+22. Select **Respond to the agent**, it will open a pop-up windows. Now click **+ Add an output**. Select **Text**.
 
-1. Enter the output name as: +++BookingConfirmation+++
+23. Enter the output name as: +++BookingConfirmation+++
 
-1. Select **Dynamic content**. Select **Outputs** from the **Compose** action.
+24. Select **Dynamic content**. Select **Outputs** from the **Compose** action.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image151.png)
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image152.png)
 
-1. Click **Save** to save the flow.
+25. Click **Save** to save the flow.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image153.png)
 
-1. After successfully saving the flow, select the back button from the top left of the navigation bar.
+26. After successfully saving the flow, select the back button from the top left of the navigation bar.
   
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image154.png)
 
-1. Select Solutions from the left navigation. Then select HealthcareSolution.
+27. Select Solutions from the left navigation. Then select HealthcareSolution.
   
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image155.png)
 
-1. You will be navigated to Power Apps. Expand the menu.
+28. Scroll down and select **See all**.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image156.png)
 
-1. Select Objects -\> Cloud flows
+29. Scroll down and select **See all**.
 
-    ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image157.png)
+    ![](./media/img11.png)
 
-1. Select Add existing -\> Automation -\> Cloud flow
+30. Select Cloud flows->Add existing->Automation->Cloud Flow.
 
-    ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image158.png)
+    ![](./media/img12.png)
 
-1. Select HC-BookAppointment flow. Then click Add to add this flow to the Healthcare solution.
+31. Select HC-BookAppointment flow. Then click Add to add this flow to the Healthcare solution.
   
-    ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image159.png)
+    ![](./media/img15.png)
 
-1. Select Publish all customizations.
+32. Select Publish all customizations.
 
-    ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image160.png)
+    ![](./media/img16.png)
 
 
 ### Task 4 — Connect the HC-BookAppointment Flow to the Agent
@@ -951,31 +953,31 @@ Integrate the booking flow with the conversation so appointment requests are aut
 
 1. Navigate back to Copilot Studio.
 
-1. Select Agents from the left-navigation panel and then open the **Northstar Patient Assistant** agent.
+2. Select Agents from the left-navigation panel and then open the **Northstar Patient Assistant** agent.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image161.png)
 
-1. Select **Topics** -\> Open the **Book Appointment** topic.
+3. Select **Topics** -\> Open the **Book Appointment** topic.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image162.png)
 
-1. In the Book Appointment topic, Locate the question: **“Which appointment would you like to book? Please enter the Slot ID.”**
+4. In the Book Appointment topic, Locate the question: **“Which appointment would you like to book? Please enter the Slot ID.”**
 
-1. Click the + **sign** immediately below this question. Select **Add a tool** -\> Select **HC-BookAppointment**.
+5. Click the + **sign** immediately below this question. Select **Add a tool** -\> Select **HC-BookAppointment**.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image163.png)
 
-1. Map the following variables.
+6. Map the following variables.
 
     | Flow Input          | Agent Variable   |
     |---------------------|------------------|
-    | `slot_id`           | `selectedSlot`   |
-    | `patient_id`        | `PatientID`      |
-    | `patient_name`      | `PatientName`    |
-    | `date_of_birth`     | `DateOfBirth`    |
-    | `specialty`         | `specialty`      |
-    | `appointment_type`  | `AppointmentType`|
-    | `reason_for_visit`  | `ReasonForVisit` |
+    | slot_id           | selectedSlot   |
+    | patient_id        | PatientID      |
+    | patient_name      | PatientName    |
+    | date_of_birth     | DateOfBirth    |
+    | specialty         | specialty      |
+    | appointment_type  | AppointmentType|
+    | reason_for_visit  | ReasonForVisit |
 
     Verify that all input parameters have been mapped correctly.
 
@@ -983,23 +985,19 @@ Integrate the booking flow with the conversation so appointment requests are aut
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image165.png)
 
-1. Replace the previous placeholder message. Select {X} to add new variable -\> Select **BookingConfirmation** output returned by the flow.
+7. Now move to the next message node and replace the previous placeholder message. Select {X} to add new variable -\> Select **BookingConfirmation** output returned by the flow.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image166.png)
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image167.png)
 
-1. The message node should display the booking confirmation returned by Power Automate.
+8. The message node should display the booking confirmation returned by Power Automate.
 
-1. Click the + **sign** below the booking confirmation message node. Select Topic management-\>End current topic.
-
-    ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image168.png)
-
-1. Select **Save**.
+9. Select **Save**.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image169.png)
 
-1. Select **Publish**, then select **Publish** again to publish the latest changes.
+10. Select **Publish**, then select **Publish** again to publish the latest changes.
 
 
 ### Task 5 - Test the End-to-End Appointment Booking Experience
@@ -1008,13 +1006,13 @@ Validate the complete appointment booking process and verify that booking detail
 
 1. Select Test to test the agent.
 
-1. Enter the following prompt:
+2. Enter the following prompt:
 
     `I want to book an appointment.`
 
     ![A screenshot of a chat Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image170.png)
 
-1. Enter the follow up questions:
+3. Enter the follow up questions:
 
     - Enter your Patient ID: +++NH2201+++
     - Please enter your date of birth: +++1985-11-02+++
@@ -1036,17 +1034,17 @@ Validate the complete appointment booking process and verify that booking detail
     ![A screenshot of a medical appointment Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image174.png)
 
 
-1. Navigate to +++https://make.powerapps.com/+++ to verify the booking.
+4. Navigate to +++https://make.powerapps.com/+++ to verify the booking.
 
-1. Select Tables-\> AppointmentSlot.
+5. Select Tables-\> AppointmentSlot/Appointment.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image175.png)
 
-1. Select **+ 19 additional rows** to view all the rows.
+6. Select **+ 19 additional rows** to view all the rows.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image176.png)
 
-1. Locate Slot Id: APT1024 and you can see that the appointment is booked.
+7. Locate Slot Id: APT1024, and you can see that the appointment is booked.
 
     ![A screenshot of a computer Description automatically generated](https://raw.githubusercontent.com/technofocus-pte/MsIQ-cplt-agntsfrntr/refs/heads/main/Lab%20Guides/Lab%2011/media/image177.png)
 
